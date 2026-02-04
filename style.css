@@ -1,0 +1,408 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+:root {
+    --purple500: #7aa3a0;
+    --purple300: #050407;
+    --purple600: #345964;
+    --red600: #772626;
+    --body: #f9f6ff;
+    --max-width: 1200px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    line-height: 1.4;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR  */
+section {
+    scroll-margin: 50px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: var(--purple300);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    transition: 0.2s ease-in-out;
+}
+
+button:hover {
+    transition: 0.2s ease-in-out;
+    opacity: 0.8;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    border-bottom: 2px solid transparent;
+    transition: 0.2s ease-in;
+}
+
+nav ul li:hover {
+    border-bottom: 2px solid white;
+    transition: 0.2s ease-in;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+#menu-icon {
+    display: none;
+}
+
+/* ============================= */
+/* Responsive Navbar */
+/* ============================= */
+
+/* Hamburger icon */
+.menu-icon {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #4D4D4D;
+}
+
+.menu-icon .fa-times {
+    display: none;
+}
+
+/* HERO SECTION  */
+.hero-section {
+    background-image: url(images/austin-neill-hgO1wFPXl3I-unsplash.jpg);
+    height: 100vh;
+    display: grid;
+    color: white;
+    place-items: center;
+    text-align: center;
+}
+
+.hero-section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero-section h1 {
+    font-size: 96px;
+}
+
+.hero-section h3 {
+    font-size: 32px;
+}
+
+/* MUSIC SECTION  */
+
+.music-section {
+    padding-top: 50px;
+    background: var(--purple500);
+}
+
+.music-section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    color: rgb(252, 249, 249);
+}
+
+.ipad-iphone-img {
+    margin-top: -400px;
+    position: relative;
+    top: 400px;
+}
+
+.primary-btn {
+    background-color: var(--red600);
+    color: white;
+}
+
+.secondary-btn {
+    background-color: var(--purple300);
+    color: white;
+}
+
+/* ABOUT MUSIC SECTION  */
+.about-music {
+    padding-top: 500px;
+    display: grid;
+    place-items: center;
+    gap: 50px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* VEDIO SECTION  */
+.video-section {
+    background-image: url(images/daniela-becerra-IHgyeUsNxzQ-unsplash.jpg);
+    min-height: 800px;
+    display: grid;
+    place-items: center;
+    color: white;
+    text-align: center;
+}
+
+.video-section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: -200px;
+}
+
+.hero-section,
+.video-section {
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* CARD SECTION  */
+
+.gift-section {
+    display: flex;
+    justify-content: center;
+    margin: 100px 0;
+    gap: 50px;
+}
+
+.gift-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* FOOTER SECTION  */
+
+.footer-upper {
+    background-color: var(--purple600);
+    padding: 20px;
+}
+
+.footer-upper .container {
+    display: flex;
+    color: white;
+    justify-content: space-between;
+}
+
+.footer-upper h4 {
+    padding-bottom: 10px;
+    border-bottom: 2px solid white;
+    margin-bottom: 10px;
+}
+
+.footer-lower {
+    background-color: var(--purple300);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+.gift-section {
+    scroll-margin: 120px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE FIX
+   ========================= */
+
+@media (max-width: 768px) {
+
+    /* GENERAL CONTAINER */
+    .container {
+        padding: 0 20px;
+     
+    }
+
+    /* NAVBAR */
+    @media (max-width: 768px) {
+    nav {
+        flex-direction: row; /* keep logo and hamburger side by side */
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 0;
+        height: 60px;
+    }
+
+    .menu-icon {
+        display: block;
+        font-size: 24px;
+        cursor: pointer;
+        color: white; /* make it visible */
+    }
+
+    /* hide nav-links by default */
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgb(14, 13, 13);
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        z-index: 99;
+    }
+
+    /* show nav-links when toggle is checked */
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    #menu-toggle:checked + .menu-icon .fa-bars {
+        display: none;
+    }
+
+    #menu-toggle:checked + .menu-icon .fa-times {
+        display: inline;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+    /* Hide register button */
+    .btn {
+        display: none;
+    }
+
+
+
+    .logo {
+        font-size: 26px;
+    }
+
+
+
+    /* HERO SECTION */
+    .hero-section {
+        height: auto;
+        padding: 80px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 42px;
+    }
+
+    .hero-section h3 {
+        font-size: 20px;
+    }
+
+    .hero-section p {
+        font-size: 15px;
+    }
+
+    /* MUSIC SECTION */
+    .music-section {
+        padding-bottom: 80px;
+    }
+
+    .ipad-iphone-img {
+        margin-top: 30px;
+        position: static;
+    }
+
+    .ipad-iphone-img img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* ABOUT MUSIC SECTION */
+    .about-music {
+        padding-top: 80px;
+        gap: 30px;
+    }
+
+    .about-music img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* VIDEO SECTION */
+    .video-section {
+        min-height: auto;
+        padding: 100px 0;
+    }
+
+    .video-section .container {
+        margin-top: 0;
+    }
+
+    /* GIFT SECTION */
+    .gift-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .gift-card img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* FOOTER */
+    .footer-upper .container {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-links ul {
+        padding-top: 10px;
+    }
+}
